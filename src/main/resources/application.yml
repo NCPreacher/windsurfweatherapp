@@ -1,0 +1,26 @@
+app:
+
+  integration:
+    url: https://api.weatherbit.io/v2.0
+    key:
+
+  locations:
+    - city: Jastarnia
+      latitude: 54.6967
+      longitude: 18.6783
+
+    - city: Bridgetown
+      latitude: 13.0975
+      longitude: -59.6167
+
+    - city: Fortaleza
+      latitude: -3.7319
+      longitude: -38.5267
+
+    - city: Pissouri
+      latitude: 34.6694
+      longitude: 32.7011
+
+    - city: Le Morne
+      latitude: -20.4597
+      longitude: 57.3225
